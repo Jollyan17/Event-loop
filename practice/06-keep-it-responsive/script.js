@@ -12,10 +12,11 @@
 
 function heavyWork() {
   const start = Date.now();
-  while (Date.now() - start < 300) {}
+  while (Date.now() - start < 3000) {}
   console.log("Heavy work done");
 }
 
 console.log("Start");
-heavyWork();
+setTimeout(heavyWork, 0); 
 console.log("Page is responsive");
+
